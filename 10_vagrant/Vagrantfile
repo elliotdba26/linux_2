@@ -17,8 +17,6 @@ Vagrant.configure("2") do |config|
       end
   end
 
-  config.vm.synced_folder ".", "/vagrant", disabled: true
-
     config.vm.define "nfs-client" do |s|
       s.vm.hostname = "nfs-client"
       s.vm.network "private_network", ip: "192.168.56.20"
